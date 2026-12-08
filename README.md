@@ -1,28 +1,43 @@
-# AI Research Agent
-
-An AI Research Agent built using **n8n, Google Gemini, Simple Memory, and SerpApi**.
+# AI Research Assistant Agent
 
 ## Project Overview
-This AI Agent can answer user questions, remember recent conversations, and search Google for up-to-date information.
+An AI Research Assistant Agent built in **n8n** that searches the web, reads webpages, and generates structured research reports with source URLs.
+
+**Midterm Project — Option 4: AI Research Assistant Agent**
 
 ## Technologies Used
-- **n8n:** Builds and automates the workflow.
-- **Google Gemini:** Generates AI responses.
-- **Simple Memory:** Remembers recent chat messages.
-- **SerpApi:** Searches Google for information.
+- **n8n:** AI Agent workflow automation
+- **Google Gemini:** AI language model
+- **SerpApi:** Google Search
+- **HTTP Request Tool:** Reads webpage content
+- **Simple Memory:** Remembers recent conversations
 
-## Workflow
-User Message → Chat Trigger → AI Agent → AI Response
+## How It Works
+1. The user submits a research question.
+2. The AI Agent uses Google Search to find information.
+3. The HTTP Request Tool reads relevant webpages.
+4. Gemini processes the information.
+5. The agent generates a structured research report.
 
-The AI Agent is connected to Gemini, Simple Memory, and SerpApi.
+## Report Format
+- Research Topic
+- Summary
+- Key Findings
+- Conclusion
+- Sources with URLs
 
 ## Testing
-- Tested basic chatbot responses.
-- Tested conversation memory.
-- Successfully tested Google Search using SerpApi.
+- Successfully tested Google Search and webpage reading.
+- Generated a research report about AI in education.
+- Checked source accuracy and identified partially supported claims.
+- Tested hallucinations using an unverifiable worldwide statistic.
+- Verified successful workflow execution in n8n.
 
-## How to Use
-1. Download the workflow JSON file.
-2. Import it into n8n.
-3. Configure your own Gemini and SerpApi API credentials.
-4. Test the workflow using the chat interface.
+## How to Run
+1. Download `AI_Research_Agent_V2_GitHub_Safe.json`.
+2. Import the workflow into n8n.
+3. Configure your own Google Gemini and SerpApi API credentials.
+4. Install the SerpApi community node if required.
+5. Open the chat and ask a research question.
+
+**Note:** API credentials are not included in the shared workflow.
